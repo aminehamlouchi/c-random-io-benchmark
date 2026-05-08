@@ -1,0 +1,5 @@
+myio
+*.o
+*.dat
+*.bin
+.DS_Store
